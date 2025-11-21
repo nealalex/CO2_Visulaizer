@@ -1,0 +1,5 @@
+{
+  "name": "CO2 Isotherm Visualizer",
+  "description": "Interactive visualization of Carbon Dioxide density profiles across varying pressures and temperatures using the Peng-Robinson Equation of State, augmented with Gemini AI thermodynamic analysis.",
+  "requestFramePermissions": []
+}
